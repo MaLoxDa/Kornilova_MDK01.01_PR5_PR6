@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="c744f5ec93b8448d9237c19bbcf043bf" Name="Diagram1">
+        <EntityTypeShape EntityType="SoftwareCompanyModel.Client" Width="1.5" PointX="1.5" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="SoftwareCompanyModel.Contract" Width="1.5" PointX="0.75" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="SoftwareCompanyModel.Employee" Width="1.5" PointX="0.75" PointY="8.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="SoftwareCompanyModel.Estimate" Width="1.5" PointX="5.25" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="SoftwareCompanyModel.Project" Width="1.5" PointX="3" PointY="8.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SoftwareCompanyModel.ProjectAssignment" Width="1.5" PointX="5.25" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="SoftwareCompanyModel.Reporting" Width="1.5" PointX="3.75" PointY="1.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="SoftwareCompanyModel.SoftwareProduct" Width="1.5" PointX="5.25" PointY="13" IsExpanded="true" />
+        <EntityTypeShape EntityType="SoftwareCompanyModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="1.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="SoftwareCompanyModel.TaxPayment" Width="1.5" PointX="7.75" PointY="1.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="SoftwareCompanyModel.TechnicalTask" Width="1.5" PointX="5.25" PointY="15.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="SoftwareCompanyModel.User" Width="1.5" PointX="3" PointY="20.875" IsExpanded="true" />
+        <AssociationConnector Association="SoftwareCompanyModel.FK_Contract_Client" ManuallyRouted="false" />
+        <AssociationConnector Association="SoftwareCompanyModel.FK_Project_Contract" ManuallyRouted="false" />
+        <AssociationConnector Association="SoftwareCompanyModel.FK_PA_Employee" ManuallyRouted="false" />
+        <AssociationConnector Association="SoftwareCompanyModel.FK_Project_Curator" ManuallyRouted="false" />
+        <AssociationConnector Association="SoftwareCompanyModel.FK_User_Employee" ManuallyRouted="false" />
+        <AssociationConnector Association="SoftwareCompanyModel.FK_Estimate_Project" ManuallyRouted="false" />
+        <AssociationConnector Association="SoftwareCompanyModel.FK_PA_Project" ManuallyRouted="false" />
+        <AssociationConnector Association="SoftwareCompanyModel.FK_Product_Project" ManuallyRouted="false" />
+        <AssociationConnector Association="SoftwareCompanyModel.FK_TT_Project" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
