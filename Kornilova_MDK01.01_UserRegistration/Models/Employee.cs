@@ -1,4 +1,4 @@
-namespace Kornilova_MDK01._01_UserRegistration.Models
+﻿namespace Kornilova_MDK01._01_UserRegistration.Models
 {
     using System;
     using System.Collections.Generic;
@@ -14,8 +14,10 @@ namespace Kornilova_MDK01._01_UserRegistration.Models
         }
     
         public int EmployeeID { get; set; }
-        public string FullName { get; set; }
-        public string Position { get; set; }
+        public string Surname { get; set; }
+        public string FirstName { get; set; }
+        public string Patronymic { get; set; }
+        public Nullable<int> PositionID { get; set; }
         public Nullable<System.DateTime> HireDate { get; set; }
         public Nullable<decimal> Salary { get; set; }
         public string Phone { get; set; }

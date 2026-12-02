@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Linq;
 using PasswordHasher;
 using Kornilova_MDK01._01_UserRegistration.Models;
 
@@ -11,12 +12,6 @@ namespace Kornilova_MDK01._01_UserRegistration
             Console.WriteLine("Создание новой учетной записи для пользователя");
             Console.WriteLine();
 
-            Console.Write("Введите имя пользователя: ");
-            string firstName = Console.ReadLine();
-
-            Console.Write("Введите фамилию пользователя: ");
-            string lastName = Console.ReadLine();
-
             Console.Write("Введите логин пользователя: ");
             string login = Console.ReadLine();
 
@@ -28,13 +23,16 @@ namespace Kornilova_MDK01._01_UserRegistration
 
             try
             {
+                int roleId = Helper.GetContext().Role
+                    .Where(r => r.Name == "User")
+                    .Select(r => r.RoleID)
+                    .First();
+
                 User newUser = new User
                 {
                     Login = login,
                     Password = hashedPassword,
-                    Role = "User",
-                    FirstName = firstName,
-                    LastName = lastName,
+                    RoleID = roleId,
                     CreatedDate = DateTime.Now
                 };
 
